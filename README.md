@@ -157,8 +157,6 @@ fun_fact: Solved 400+ DSA problems and still debugging life one commit at a time
 ### 🔥 Contribution Snake
 <img src="https://raw.githubusercontent.com/shekhar143542/shekhar143542/output/github-contribution-grid-snake-dark.svg" width="100%" alt="snake animation — will appear once workflow runs"/>
 
-<sub>⚠️ This image is broken right now because the file doesn't exist in your repo yet — it only gets created after the workflow below runs once. Save <code>snake.yml</code> to <code>.github/workflows/snake.yml</code> in your <code>shekhar143542/shekhar143542</code> repo, then go to the <b>Actions</b> tab and manually run it once ("Run workflow"). It'll create an <code>output</code> branch with the SVG, and this image will start rendering.</sub>
-
 </div>
 
 ---
@@ -177,20 +175,6 @@ fun_fact: Solved 400+ DSA problems and still debugging life one commit at a time
 <a href="https://leetcode.com/u/shekhar1357/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 <a href="https://www.geeksforgeeks.org/profile/shekharku6d29" target="_blank"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
 
-</div>
-
----
-
-## 🌐 3D Contribution Calendar
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/shekhar143542/shekhar143542/main/robot-contrib/robot-builder-3d.svg?cb=20260712fix2" width="100%" alt="a robot building an isometric 3D contribution calendar"/>
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=gradient&customColorList=6,11,20&height=60&section=header&text=&fontSize=0&cb=20260712" width="100%"/>
 </div>
 
 ---
