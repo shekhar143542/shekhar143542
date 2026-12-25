@@ -38,15 +38,15 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.06s" dur="0.3s" fill="freeze"/>
-        <polygon points="120,144.6 130,149.6 130,175 120,170" fill="#2bb845"/>
-        <polygon points="130,149.6 140,144.6 140,170 130,175" fill="#33c94c"/>
-        <polygon points="130,139.6 140,144.6 130,149.6 120,144.6" fill="#39d353" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="120,144.6 130,149.6 130,175 120,170" fill="#00551f"/>
+        <polygon points="130,149.6 140,144.6 140,170 130,175" fill="#005f27"/>
+        <polygon points="130,139.6 140,144.6 130,149.6 120,144.6" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.07s" dur="0.3s" fill="freeze"/>
-        <polygon points="110,156 120,161 120,180 110,175" fill="#1c8a34"/>
-        <polygon points="120,161 130,156 130,175 120,180" fill="#219c3b"/>
-        <polygon points="120,151 130,156 120,161 110,156" fill="#26a641" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="110,156 120,161 120,180 110,175" fill="#00551f"/>
+        <polygon points="120,161 130,156 130,175 120,180" fill="#005f27"/>
+        <polygon points="120,151 130,156 120,161 110,156" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.09s" dur="0.3s" fill="freeze"/>
@@ -164,9 +164,9 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.33s" dur="0.3s" fill="freeze"/>
-        <polygon points="150,162.8 160,167.8 160,190 150,185" fill="#2bb845"/>
-        <polygon points="160,167.8 170,162.8 170,185 160,190" fill="#33c94c"/>
-        <polygon points="160,157.8 170,162.8 160,167.8 150,162.8" fill="#39d353" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="150,162.8 160,167.8 160,190 150,185" fill="#00551f"/>
+        <polygon points="160,167.8 170,162.8 170,185 160,190" fill="#005f27"/>
+        <polygon points="160,157.8 170,162.8 160,167.8 150,162.8" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.3s" fill="freeze"/>
@@ -176,9 +176,9 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.36s" dur="0.3s" fill="freeze"/>
-        <polygon points="130,185.6 140,190.6 140,200 130,195" fill="#00551f"/>
-        <polygon points="140,190.6 150,185.6 150,195 140,200" fill="#005f27"/>
-        <polygon points="140,180.6 150,185.6 140,190.6 130,185.6" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="130,185.6 140,190.6 140,200 130,195" fill="#0a331f"/>
+        <polygon points="140,190.6 150,185.6 150,195 140,200" fill="#0c3a24"/>
+        <polygon points="140,180.6 150,185.6 140,190.6 130,185.6" fill="#0e4429" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.36s" dur="0.3s" fill="freeze"/>
@@ -224,9 +224,9 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.3s" fill="freeze"/>
-        <polygon points="210,159.2 220,164.2 220,180 210,175" fill="#1c8a34"/>
-        <polygon points="220,164.2 230,159.2 230,175 220,180" fill="#219c3b"/>
-        <polygon points="220,154.2 230,159.2 220,164.2 210,159.2" fill="#26a641" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="210,159.2 220,164.2 220,180 210,175" fill="#00551f"/>
+        <polygon points="220,164.2 230,159.2 230,175 220,180" fill="#005f27"/>
+        <polygon points="220,154.2 230,159.2 220,164.2 210,159.2" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.46s" dur="0.3s" fill="freeze"/>
@@ -242,9 +242,9 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.49s" dur="0.3s" fill="freeze"/>
-        <polygon points="180,180.6 190,185.6 190,195 180,190" fill="#00551f"/>
-        <polygon points="190,185.6 200,180.6 200,190 190,195" fill="#005f27"/>
-        <polygon points="190,175.6 200,180.6 190,185.6 180,180.6" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="180,180.6 190,185.6 190,195 180,190" fill="#0a331f"/>
+        <polygon points="190,185.6 200,180.6 200,190 190,195" fill="#0c3a24"/>
+        <polygon points="190,175.6 200,180.6 190,185.6 180,180.6" fill="#0e4429" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.51s" dur="0.3s" fill="freeze"/>
@@ -254,9 +254,9 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.52s" dur="0.3s" fill="freeze"/>
-        <polygon points="160,190.6 170,195.6 170,205 160,200" fill="#00551f"/>
-        <polygon points="170,195.6 180,190.6 180,200 170,205" fill="#005f27"/>
-        <polygon points="170,185.6 180,190.6 170,195.6 160,190.6" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="160,190.6 170,195.6 170,205 160,200" fill="#0a331f"/>
+        <polygon points="170,195.6 180,190.6 180,200 170,205" fill="#0c3a24"/>
+        <polygon points="170,185.6 180,190.6 170,195.6 160,190.6" fill="#0e4429" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.54s" dur="0.3s" fill="freeze"/>
@@ -278,9 +278,9 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.57s" dur="0.3s" fill="freeze"/>
-        <polygon points="200,180.6 210,185.6 210,195 200,190" fill="#00551f"/>
-        <polygon points="210,185.6 220,180.6 220,190 210,195" fill="#005f27"/>
-        <polygon points="210,175.6 220,180.6 210,185.6 200,180.6" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="200,180.6 210,185.6 210,195 200,190" fill="#0a331f"/>
+        <polygon points="210,185.6 220,180.6 220,190 210,195" fill="#0c3a24"/>
+        <polygon points="210,175.6 220,180.6 210,185.6 200,180.6" fill="#0e4429" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.59s" dur="0.3s" fill="freeze"/>
@@ -308,9 +308,9 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.63s" dur="0.3s" fill="freeze"/>
-        <polygon points="230,175.6 240,180.6 240,190 230,185" fill="#00551f"/>
-        <polygon points="240,180.6 250,175.6 250,185 240,190" fill="#005f27"/>
-        <polygon points="240,170.6 250,175.6 240,180.6 230,175.6" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="230,175.6 240,180.6 240,190 230,185" fill="#0a331f"/>
+        <polygon points="240,180.6 250,175.6 250,185 240,190" fill="#0c3a24"/>
+        <polygon points="240,170.6 250,175.6 240,180.6 230,175.6" fill="#0e4429" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.65s" dur="0.3s" fill="freeze"/>
@@ -332,15 +332,15 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.69s" dur="0.3s" fill="freeze"/>
-        <polygon points="190,192.4 200,197.4 200,210 190,205" fill="#00551f"/>
-        <polygon points="200,197.4 210,192.4 210,205 200,210" fill="#005f27"/>
-        <polygon points="200,187.4 210,192.4 200,197.4 190,192.4" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="190,192.4 200,197.4 200,210 190,205" fill="#0a331f"/>
+        <polygon points="200,197.4 210,192.4 210,205 200,210" fill="#0c3a24"/>
+        <polygon points="200,187.4 210,192.4 200,197.4 190,192.4" fill="#0e4429" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.70s" dur="0.3s" fill="freeze"/>
-        <polygon points="180,200.6 190,205.6 190,215 180,210" fill="#00551f"/>
-        <polygon points="190,205.6 200,200.6 200,210 190,215" fill="#005f27"/>
-        <polygon points="190,195.6 200,200.6 190,205.6 180,200.6" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="180,200.6 190,205.6 190,215 180,210" fill="#0a331f"/>
+        <polygon points="190,205.6 200,200.6 200,210 190,215" fill="#0c3a24"/>
+        <polygon points="190,195.6 200,200.6 190,205.6 180,200.6" fill="#0e4429" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.72s" dur="0.3s" fill="freeze"/>
@@ -458,9 +458,9 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.96s" dur="0.3s" fill="freeze"/>
-        <polygon points="220,207.4 230,212.4 230,225 220,220" fill="#00551f"/>
-        <polygon points="230,212.4 240,207.4 240,220 230,225" fill="#005f27"/>
-        <polygon points="230,202.4 240,207.4 230,212.4 220,207.4" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="220,207.4 230,212.4 230,225 220,220" fill="#0a331f"/>
+        <polygon points="230,212.4 240,207.4 240,220 230,225" fill="#0c3a24"/>
+        <polygon points="230,202.4 240,207.4 230,212.4 220,207.4" fill="#0e4429" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.97s" dur="0.3s" fill="freeze"/>
@@ -470,9 +470,9 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.99s" dur="0.3s" fill="freeze"/>
-        <polygon points="200,220.6 210,225.6 210,235 200,230" fill="#00551f"/>
-        <polygon points="210,225.6 220,220.6 220,230 210,235" fill="#005f27"/>
-        <polygon points="210,215.6 220,220.6 210,225.6 200,220.6" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="200,220.6 210,225.6 210,235 200,230" fill="#0a331f"/>
+        <polygon points="210,225.6 220,220.6 220,230 210,235" fill="#0c3a24"/>
+        <polygon points="210,215.6 220,220.6 210,225.6 200,220.6" fill="#0e4429" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="0.99s" dur="0.3s" fill="freeze"/>
@@ -482,15 +482,15 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="1.00s" dur="0.3s" fill="freeze"/>
-        <polygon points="260,200.6 270,205.6 270,215 260,210" fill="#00551f"/>
-        <polygon points="270,205.6 280,200.6 280,210 270,215" fill="#005f27"/>
-        <polygon points="270,195.6 280,200.6 270,205.6 260,200.6" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="260,200.6 270,205.6 270,215 260,210" fill="#0a331f"/>
+        <polygon points="270,205.6 280,200.6 280,210 270,215" fill="#0c3a24"/>
+        <polygon points="270,195.6 280,200.6 270,205.6 260,200.6" fill="#0e4429" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="1.02s" dur="0.3s" fill="freeze"/>
-        <polygon points="250,202.4 260,207.4 260,220 250,215" fill="#00551f"/>
-        <polygon points="260,207.4 270,202.4 270,215 260,220" fill="#005f27"/>
-        <polygon points="260,197.4 270,202.4 260,207.4 250,202.4" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="250,202.4 260,207.4 260,220 250,215" fill="#0a331f"/>
+        <polygon points="260,207.4 270,202.4 270,215 260,220" fill="#0c3a24"/>
+        <polygon points="260,197.4 270,202.4 260,207.4 250,202.4" fill="#0e4429" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="1.03s" dur="0.3s" fill="freeze"/>
@@ -536,9 +536,9 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="1.13s" dur="0.3s" fill="freeze"/>
-        <polygon points="250,212.4 260,217.4 260,230 250,225" fill="#00551f"/>
-        <polygon points="260,217.4 270,212.4 270,225 260,230" fill="#005f27"/>
-        <polygon points="260,207.4 270,212.4 260,217.4 250,212.4" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="250,212.4 260,217.4 260,230 250,225" fill="#0a331f"/>
+        <polygon points="260,217.4 270,212.4 270,225 260,230" fill="#0c3a24"/>
+        <polygon points="260,207.4 270,212.4 260,217.4 250,212.4" fill="#0e4429" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="1.14s" dur="0.3s" fill="freeze"/>
@@ -830,15 +830,21 @@
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="1.75s" dur="0.3s" fill="freeze"/>
-        <polygon points="320,234.6 330,239.6 330,265 320,260" fill="#2bb845"/>
-        <polygon points="330,239.6 340,234.6 340,260 330,265" fill="#33c94c"/>
-        <polygon points="330,229.6 340,234.6 330,239.6 320,234.6" fill="#39d353" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="320,234.6 330,239.6 330,265 320,260" fill="#00551f"/>
+        <polygon points="330,239.6 340,234.6 340,260 330,265" fill="#005f27"/>
+        <polygon points="330,229.6 340,234.6 330,239.6 320,234.6" fill="#006d32" stroke="#0d1117" stroke-width="0.4"/>
       </g>
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="1.77s" dur="0.3s" fill="freeze"/>
-        <polygon points="310,249.2 320,254.2 320,270 310,265" fill="#1c8a34"/>
-        <polygon points="320,254.2 330,249.2 330,265 320,270" fill="#219c3b"/>
-        <polygon points="320,244.2 330,249.2 320,254.2 310,249.2" fill="#26a641" stroke="#0d1117" stroke-width="0.4"/>
+        <polygon points="310,231 320,236 320,270 310,265" fill="#2bb845"/>
+        <polygon points="320,236 330,231 330,265 320,270" fill="#33c94c"/>
+        <polygon points="320,226 330,231 320,236 310,231" fill="#39d353" stroke="#0d1117" stroke-width="0.4"/>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" begin="1.78s" dur="0.3s" fill="freeze"/>
+        <polygon points="300,267 310,272 310,275 300,270" fill="#0d1117"/>
+        <polygon points="310,272 320,267 320,270 310,275" fill="#11161c"/>
+        <polygon points="310,262 320,267 310,272 300,267" fill="#161b22" stroke="#0d1117" stroke-width="0.4"/>
       </g>
   
     <g id="robot">
